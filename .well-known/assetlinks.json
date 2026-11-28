@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.usproblogger.twa",
+        "sha256_cert_fingerprints": ["30:11:F9:2B:49:EF:47:9C:8E:48:F2:27:94:A7:B3:7B:13:F5:BA:9F:DE:01:BB:D1:BE:F1:78:3C:26:1A:A5:1B"]
+      }
+    }]
